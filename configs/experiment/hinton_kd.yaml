@@ -1,0 +1,35 @@
+# Experiment Configuration: Hinton KD
+
+experiment_name: "hinton_kd"
+seed: 42
+device: "cuda"
+
+data:
+  dataset: "cifar100"
+  data_dir: "./data"
+  batch_size: 128
+  num_workers: 4
+
+teacher:
+  model: "wrn40_2"
+  checkpoint: "results/checkpoints/teacher_wrn40_2.pt"
+
+student:
+  model: "wrn16_2"
+
+distillation:
+  method: "hinton_kd"
+  temperature: 4.0
+  alpha: 0.5
+
+training:
+  epochs: 200
+  optimizer: "sgd"
+  learning_rate: 0.05
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: "cosine"
+
+logging:
+  log_dir: "results/logs"
+  checkpoint_dir: "results/checkpoints"

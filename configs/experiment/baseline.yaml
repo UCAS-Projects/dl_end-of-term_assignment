@@ -1,0 +1,26 @@
+# Experiment Configuration: Baseline Student Training (no KD)
+
+experiment_name: "baseline_student"
+seed: 42
+device: "cuda"
+
+data:
+  dataset: "cifar100"
+  data_dir: "./data"
+  batch_size: 128
+  num_workers: 4
+
+student:
+  model: "resnet18"
+
+training:
+  epochs: 200
+  optimizer: "sgd"
+  learning_rate: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: "cosine"
+
+logging:
+  log_dir: "results/logs"
+  checkpoint_dir: "results/checkpoints"

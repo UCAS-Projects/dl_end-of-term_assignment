@@ -1,0 +1,25 @@
+# Train Teacher: WRN-40-2 on CIFAR-100
+experiment_name: "teacher_wrn40_2"
+seed: 42
+device: "cuda"
+
+data:
+  dataset: "cifar100"
+  data_dir: "./data"
+  batch_size: 128
+  num_workers: 4
+
+teacher:
+  model: "wrn40_2"
+
+training:
+  epochs: 200
+  optimizer: "sgd"
+  learning_rate: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: "cosine"
+
+logging:
+  log_dir: "results/logs"
+  checkpoint_dir: "results/checkpoints"

@@ -1,0 +1,65 @@
+{
+  "exp1_reproduce": {
+    "baseline_resnet18": {
+      "accuracy": 78.40999960899353,
+      "ece": 0.04499579221010208,
+      "params_M": 11.220132
+    },
+    "baseline_wrn16_2": {
+      "accuracy": 70.77000141143799,
+      "ece": 0.12171529233455658,
+      "params_M": 0.703284
+    },
+    "kd_wrn40_2_to_wrn16_2_hinton_kd": {
+      "accuracy": 70.95000147819519,
+      "ece": 0.1947503387928009,
+      "params_M": 0.703284
+    },
+    "kd_resnet50_to_resnet18_hinton_kd": {
+      "accuracy": 79.22999858856201,
+      "ece": 0.08784280717372894,
+      "params_M": 11.220132
+    },
+    "kd_wrn40_2_to_wrn16_2_attention_transfer": {
+      "accuracy": 68.33999752998352,
+      "ece": 0.21177536249160767,
+      "params_M": 0.703284
+    },
+    "kd_resnet50_to_resnet18_attention_transfer": {
+      "accuracy": 79.28000092506409,
+      "ece": 0.08629955351352692,
+      "params_M": 11.220132
+    }
+  },
+  "exp2_temperature": [
+    {
+      "temperature": 8,
+      "top1": 68.62000226974487,
+      "ece": 0.20903025567531586
+    },
+    {
+      "temperature": 16,
+      "top1": 70.169997215271,
+      "ece": 0.1771104633808136
+    },
+    {
+      "temperature": 32,
+      "top1": 68.50000023841858,
+      "ece": 0.17395128309726715
+    }
+  ],
+  "exp6_confidence": {
+    "teacher": {
+      "acc": 73.15000295639038,
+      "ece": 0.16291025280952454
+    },
+    "student": {
+      "acc": 70.95999717712402,
+      "ece": 0.12048744410276413
+    },
+    "student_kd": {
+      "acc": 71.0099995136261,
+      "ece": 0.19551321864128113
+    }
+  }
+}

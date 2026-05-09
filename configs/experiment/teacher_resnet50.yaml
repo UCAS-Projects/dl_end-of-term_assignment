@@ -1,0 +1,25 @@
+# Train Teacher: ResNet-50 on CIFAR-100
+experiment_name: "teacher_resnet50"
+seed: 42
+device: "cuda"
+
+data:
+  dataset: "cifar100"
+  data_dir: "./data"
+  batch_size: 128
+  num_workers: 4
+
+teacher:
+  model: "resnet50"
+
+training:
+  epochs: 200
+  optimizer: "sgd"
+  learning_rate: 0.1
+  momentum: 0.9
+  weight_decay: 0.0005
+  scheduler: "step"
+
+logging:
+  log_dir: "results/logs"
+  checkpoint_dir: "results/checkpoints"

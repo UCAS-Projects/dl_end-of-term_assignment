@@ -1,0 +1,6 @@
+{
+  "1": {
+    "name": "Reproduce Classic KD + AT",
+    "result": "{'baseline_resnet18': {'accuracy': 78.40999960899353, 'ece': 0.04499579221010208, 'params_M': 11.220132}, 'baseline_wrn16_2': {'accuracy': 70.77000141143799, 'ece': 0.12171529233455658, 'params_M': 0.703284}, 'kd_wrn40_2_to_wrn16_2_hinton_kd': {'accuracy': 70.95000147819519, 'ece': 0.1947503387928009, 'params_M': 0.703284}, 'kd_resnet50_to_resnet18_hinton_kd': {'accuracy': 79.22999858856201, 'ece': 0.08784280717372894, 'params_M': 11.220132}, 'kd_wrn40_2_to_wrn16_2_attention_transfer': {'accurac"
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "label": "WRN->WRN\n(Small Gap)",
+    "teacher": "wrn40_2",
+    "student": "wrn16_2",
+    "student_only": 70.77,
+    "student_kd": 70.95,
+    "ece_student": 0.122,
+    "ece_kd": 0.195,
+    "improvement": 0.18
+  },
+  {
+    "label": "ResNet->ResNet\n(Medium Gap)",
+    "teacher": "resnet50",
+    "student": "resnet18",
+    "student_only": 78.41,
+    "student_kd": 79.23,
+    "ece_student": 0.045,
+    "ece_kd": 0.088,
+    "improvement": 0.82
+  },
+  {
+    "label": "WRN->ResNet\n(Cross-Arch)",
+    "teacher": "wrn40_2",
+    "student": "resnet18",
+    "student_only": 78.41,
+    "student_kd": 70.89,
+    "ece_student": 0.045,
+    "ece_kd": 0.176,
+    "improvement": -7.52
+  },
+  {
+    "label": "ResNet->WRN\n(Large Gap)",
+    "teacher": "resnet50",
+    "student": "wrn16_2",
+    "student_only": 70.77,
+    "student_kd": 69.24,
+    "ece_student": 0.122,
+    "ece_kd": 0.166,
+    "improvement": -1.53
+  }
+]

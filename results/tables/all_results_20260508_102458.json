@@ -1,0 +1,172 @@
+{
+  "exp1_reproduce": {
+    "baseline_resnet18": {
+      "accuracy": 78.40999960899353,
+      "ece": 0.04499579221010208,
+      "params_M": 11.220132
+    },
+    "baseline_wrn16_2": {
+      "accuracy": 70.77000141143799,
+      "ece": 0.12171529233455658,
+      "params_M": 0.703284
+    },
+    "kd_wrn40_2_to_wrn16_2_hinton_kd": {
+      "accuracy": 70.95000147819519,
+      "ece": 0.1947503387928009,
+      "params_M": 0.703284
+    },
+    "kd_resnet50_to_resnet18_hinton_kd": {
+      "accuracy": 79.22999858856201,
+      "ece": 0.08784280717372894,
+      "params_M": 11.220132
+    },
+    "kd_wrn40_2_to_wrn16_2_attention_transfer": {
+      "accuracy": 68.33999752998352,
+      "ece": 0.21177536249160767,
+      "params_M": 0.703284
+    },
+    "kd_resnet50_to_resnet18_attention_transfer": {
+      "accuracy": 79.28000092506409,
+      "ece": 0.08629955351352692,
+      "params_M": 11.220132
+    }
+  },
+  "exp2_temperature": [
+    {
+      "temperature": 8,
+      "top1": 68.62000226974487,
+      "ece": 0.20903025567531586
+    },
+    {
+      "temperature": 16,
+      "top1": 70.169997215271,
+      "ece": 0.1771104633808136
+    },
+    {
+      "temperature": 32,
+      "top1": 68.50000023841858,
+      "ece": 0.17395128309726715
+    }
+  ],
+  "exp3_capacity_gap": [
+    {
+      "label": "WRN->WRN\n(Small Gap)",
+      "teacher": "wrn40_2",
+      "student": "wrn16_2",
+      "student_only": 70.77,
+      "student_kd": 70.95,
+      "ece_student": 0.122,
+      "ece_kd": 0.195,
+      "improvement": 0.18
+    },
+    {
+      "label": "ResNet->ResNet\n(Medium Gap)",
+      "teacher": "resnet50",
+      "student": "resnet18",
+      "student_only": 78.41,
+      "student_kd": 79.23,
+      "ece_student": 0.045,
+      "ece_kd": 0.088,
+      "improvement": 0.82
+    },
+    {
+      "label": "WRN->ResNet\n(Cross-Arch)",
+      "teacher": "wrn40_2",
+      "student": "resnet18",
+      "student_only": 78.41,
+      "student_kd": 70.89,
+      "ece_student": 0.045,
+      "ece_kd": 0.176,
+      "improvement": -7.52
+    },
+    {
+      "label": "ResNet->WRN\n(Large Gap)",
+      "teacher": "resnet50",
+      "student": "wrn16_2",
+      "student_only": 70.77,
+      "student_kd": 69.24,
+      "ece_student": 0.122,
+      "ece_kd": 0.166,
+      "improvement": -1.53
+    }
+  ],
+  "exp6_confidence": {
+    "teacher": {
+      "acc": 73.15000295639038,
+      "ece": 0.16291025280952454
+    },
+    "student": {
+      "acc": 70.95999717712402,
+      "ece": 0.12048744410276413
+    },
+    "student_kd": {
+      "acc": 71.0099995136261,
+      "ece": 0.19551321864128113
+    }
+  },
+  "exp7_adaptive_temp": [
+    {
+      "label": "No KD (Baseline)",
+      "student": "wrn16_2",
+      "schedule": "N/A",
+      "accuracy": 70.77000141143799,
+      "ece": 0.12171529233455658
+    },
+    {
+      "label": "Fixed T=4 (Best Fixed)",
+      "student": "wrn16_2",
+      "schedule": "fixed_T=4.0",
+      "accuracy": 70.95000147819519,
+      "ece": 0.1947503387928009
+    },
+    {
+      "label": "Fixed T=16",
+      "student": "wrn16_2",
+      "schedule": "fixed_T=16.0",
+      "accuracy": 70.169997215271,
+      "ece": 0.1771104633808136
+    },
+    {
+      "label": "Fixed T=4 (Large Gap)",
+      "student": "wrn16_2",
+      "schedule": "fixed_T=4.0_rn50",
+      "accuracy": 69.24,
+      "ece": 0.166
+    },
+    {
+      "label": "Adaptive Cosine (Proposed)",
+      "student": "wrn16_2",
+      "schedule": "cosine",
+      "accuracy": 69.8199987411499,
+      "ece": 0.1996060013771057
+    },
+    {
+      "label": "Adaptive Linear",
+      "student": "wrn16_2",
+      "schedule": "linear",
+      "accuracy": 69.08000111579895,
+      "ece": 0.21161812543869019
+    },
+    {
+      "label": "Adaptive Step",
+      "student": "wrn16_2",
+      "schedule": "step",
+      "accuracy": 69.58000063896179,
+      "ece": 0.19723588228225708
+    },
+    {
+      "label": "Adaptive Cosine (Large Gap)",
+      "student": "wrn16_2",
+      "schedule": "cosine",
+      "accuracy": 69.70000267028809,
+      "ece": 0.16572952270507812
+    },
+    {
+      "label": "No KD Baseline (Large Gap)",
+      "student": "wrn16_2",
+      "schedule": "N/A",
+      "accuracy": 70.77000141143799,
+      "ece": 0.12171529233455658
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "label": "No KD (Baseline)",
+    "student": "wrn16_2",
+    "schedule": "N/A",
+    "accuracy": 70.77000141143799,
+    "ece": 0.12171529233455658
+  },
+  {
+    "label": "Fixed T=4 (Best Fixed)",
+    "student": "wrn16_2",
+    "schedule": "fixed_T=4.0",
+    "accuracy": 70.95000147819519,
+    "ece": 0.1947503387928009
+  },
+  {
+    "label": "Fixed T=16",
+    "student": "wrn16_2",
+    "schedule": "fixed_T=16.0",
+    "accuracy": 70.169997215271,
+    "ece": 0.1771104633808136
+  },
+  {
+    "label": "Fixed T=4 (Large Gap)",
+    "student": "wrn16_2",
+    "schedule": "fixed_T=4.0_rn50",
+    "accuracy": 69.24,
+    "ece": 0.166
+  },
+  {
+    "label": "Adaptive Cosine (Proposed)",
+    "student": "wrn16_2",
+    "schedule": "cosine",
+    "accuracy": 69.8199987411499,
+    "ece": 0.1996060013771057
+  },
+  {
+    "label": "Adaptive Linear",
+    "student": "wrn16_2",
+    "schedule": "linear",
+    "accuracy": 69.08000111579895,
+    "ece": 0.21161812543869019
+  },
+  {
+    "label": "Adaptive Step",
+    "student": "wrn16_2",
+    "schedule": "step",
+    "accuracy": 69.58000063896179,
+    "ece": 0.19723588228225708
+  },
+  {
+    "label": "Adaptive Cosine (Large Gap)",
+    "student": "wrn16_2",
+    "schedule": "cosine",
+    "accuracy": 69.70000267028809,
+    "ece": 0.16572952270507812
+  },
+  {
+    "label": "No KD Baseline (Large Gap)",
+    "student": "wrn16_2",
+    "schedule": "N/A",
+    "accuracy": 70.77000141143799,
+    "ece": 0.12171529233455658
+  }
+]
